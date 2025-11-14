@@ -1,0 +1,67 @@
+%-------------------------------------------------------------------------------
+%	SECTION TITLE
+%-------------------------------------------------------------------------------
+\cvsection{Projects}
+
+
+%-------------------------------------------------------------------------------
+%	CONTENT
+%-------------------------------------------------------------------------------
+\begin{cventries}
+
+\cventry
+{Reinforcement Learning \& Game AI} % Category
+{ChesSAI: Hybrid Neural Chess Engine} % Project name
+{Personal Project} % Affiliation
+{June 2025} % Date
+{
+  \begin{cvitems}
+    \item {Designed a novel hybrid chess AI combining PPO and MCTS with dynamic policy mixing ($\pi_{\text{play}} = \alpha(\text{ELO})\cdot\pi_{\text{PPO}} + (1-\alpha)\cdot\pi_{\text{MCTS}}$)}
+    \item {Implemented progressive training pipeline: 1) Supervised pretraining on human games   2) Curriculum self-play RL   3) Adversarial PPO vs Stockfish}
+    \item {Developed reward-shaping with positional control metrics and neural-guided MCTS using UCB+policy priors}
+    \item {Engineered custom state-action space (4,672-dim policy head)}
+    \item {Achieved 29\% win rate against Stockfish Level 1}
+    \item {\textbf{Technical Skills:} PyTorch, RL (PPO), MCTS, Curriculum Learning, Adversarial Training}
+    \item {\textbf{Key Innovations:} Dynamic policy mixing, Positional reward shaping, ELO-adaptive exploration}
+  \end{cvitems}
+}
+
+    
+%---------------------------------------------------------
+
+\begin{comment}
+
+  \cventry
+    {Pneuma-Scope} % Organisation
+    { Computer Vision Approach to Pneumonia Detection in Chest X-rays} % Project
+    {} % Location
+    {July 2023} % Date(s)
+    {
+      \begin{cvitems} % Description(s) of project
+        \item {Constructed a robust Convolutional Neural Network (CNN) model using Tensorflow for precise and reliable pneumonia prediction.}
+        \item {Skillfully preprocessed a vast collection of 6000+ chest x-ray images, enhancing model training quality.}
+        \item {Attained an exceptional training accuracy of 97\%, showcasing the effectiveness of the CNN architecture.}
+        \item {\textbf{Technical Skills:} Tensorflow, Matplotlib, Numpy, Pandas.}
+      \end{cvitems}
+    }
+
+
+%---------------------------------------------------------
+  \cventry
+    {NeuroDigits} % Organisation
+    {Advanced Handwritten Digit Recognition Using Convolutional Neural Networks} % Project
+    {} % Location
+    {June 2023} % Date(s)
+    {
+      \begin{cvitems} % Description(s) of project
+        \item {Constructed a Convolutional Neural Network (CNN) using TensorFlow for handwritten digit recognition.}
+        \item {Trained the CNN model utilizing a dataset of over 40,000 images of handwritten digits.}
+        \item {Attained an training accuracy of 0.989, showcasing the effectiveness of the model.}
+        \item {\textbf{Technical Skills:} Tensorflow, Matplotlib, Numpy, Pandas.}
+      \end{cvitems}
+    }
+\end{comment}
+%---------------------------------------------------------
+
+%---------------------------------------------------------
+\end{cventries}
